@@ -1,0 +1,35 @@
+.trek-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+    transition:.3s;
+}
+
+.trek-card:hover{
+    transform:translateY(-5px);
+}
+
+.trek-card h3{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+.trek-card p{
+    margin:8px 0;
+}
+
+.trek-card button{
+    margin-top:15px;
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#2e7d32;
+    color:white;
+    cursor:pointer;
+}
+
+.trek-card button:hover{
+    background:#1b5e20;
+}
